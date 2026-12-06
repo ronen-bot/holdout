@@ -7,3 +7,4 @@ A browser first-person shooter. Open the page, click to start, and play with mou
 - Best in Chrome or Edge on a computer with a graphics card. If it runs slowly, set Quality to Low in Settings.
 
 Credits: gun recordings from The Free Firearm Sound Library (public domain). Menu music played on the FluidR3 GM SoundFont by Frank Wen.
+The sound of each map (birds, insects, water, a campfire, traffic, car horns, sirens, dogs, a woodpecker, an owl, snow and wind) is field recordings from Freesound, all released under CC0 by joakgust, NickTayloe, robotjay, Yuval, HECKFRICKER, naturenotesuk, Vrymaa, lazymonk, Brett+Butter, TRP, kyles, IENBA, xkeril, chris_dagorne and SamsterBirdies.
